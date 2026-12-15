@@ -186,7 +186,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;display:flex;flex-wrap:wr
     <nav>
       <a href="#catalog">Каталог</a>
       <a href="#process">Как работаем</a>
-      <a href="#contact">Контакты</a>
+      <a href="#contact">Запись</a>
     </nav>
   </header>
 
@@ -198,7 +198,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;display:flex;flex-wrap:wr
       <p>Кухни, шкафы, столы и стеллажи. Проектируем по обмеру, изготавливаем на своей пилораме, привозим и собираем сами.</p>
       <div class="hero__actions">
         <a class="b b--fill" href="#contact">Рассчитать проект</a>
-        <a class="b" href="tel:+79232775635">+7 923 277-56-35</a>
+        <a class="b" href="#catalog">Каталог</a>
       </div>
     </div>
     <figure class="hero__shot">
@@ -277,52 +277,18 @@ footer{border-top:1px solid var(--line);padding:26px 0;display:flex;flex-wrap:wr
 
   <section class="contact" id="contact">
     <div>
-      <h2>Посчитаем<br>ваш проект</h2>
-      <p>Пришлите размеры или фото комнаты — ответим с вилкой цены в течение дня. Без навязчивых звонков.</p>
-      <dl class="info">
-        <div><dt>Цех</dt><dd>Свердлова, 56Г<br>Красноярск</dd></div>
-        <div><dt>Телефон</dt><dd><a href="tel:+79232775635">+7 923 277-56-35</a></dd></div>
-        <div><dt>Часы</dt><dd>Пн–Сб 9:00–18:00</dd></div>
-        <div><dt>Почта</dt><dd><a href="mailto:dub@example.ru">dub@example.ru</a></dd></div>
-      </dl>
+      <h2>Это демо-сайт<br>мастерской «Дуб»</h2>
+      <p>Здесь будет блок записи — форма или кнопка мессенджера. Контакты подключаются при запуске.</p>
     </div>
-
-    <form class="form" onsubmit="return false;">
-      <label for="n">Имя</label>
-      <input id="n" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
-      <label for="t">Телефон</label>
-      <input id="t" name="tel" type="tel" placeholder="+7 900 000-00-00" autocomplete="tel" required>
-      <label for="k">Что нужно</label>
-      <select id="k" name="kind">
-        <option>Кухня</option>
-        <option>Шкаф-купе</option>
-        <option>Стол</option>
-        <option>Стеллаж</option>
-        <option>Прихожая</option>
-        <option>Другое</option>
-      </select>
-      <label for="m">Размеры или комментарий</label>
-      <textarea id="m" name="msg" placeholder="Например: кухня 3,2 × 2,6 м"></textarea>
-      <button type="submit">Отправить заявку</button>
-      <p class="form__ok">Спасибо! Свяжемся в течение рабочего дня.</p>
-    </form>
   </section>
 
   <footer>
     <span>Мастерская «Дуб»</span>
-    <span>Красноярск, Свердлова 56Г</span>
-    <span>2026</span>
+    <span>Красноярск</span>
+    <span>Демо-сайт</span>
   </footer>
 
 </div>
 
-<script>
-document.querySelector('.form').addEventListener('submit', function(e){
-  e.preventDefault();
-  this.querySelector('.form__ok').style.display = 'block';
-  const b = this.querySelector('button');
-  b.disabled = true; b.textContent = 'Заявка отправлена';
-});
-</script>
 </body>
 </html>
